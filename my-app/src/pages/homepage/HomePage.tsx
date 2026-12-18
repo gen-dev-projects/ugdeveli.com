@@ -333,13 +333,6 @@ export default function HomePage() {
             <h1 className={styles.name}>I’m Umut Gençay Develi</h1>
             <p className={styles.nameNote}>I go by Gençay or Gen.</p>
             <h2 className={styles.role}>Software Engineering student</h2>
-{/* 
-            <p>
-              I’m a third-year student in the HBO-ICT bachelor’s programme,
-              specializing in Software Engineering, at the Amsterdam University
-              of Applied Sciences (AUAS). I expect to graduate in July 2028 and
-              am currently working on a project as part of my internship.
-            </p> */}
 
             <p>
               I take a problem-first approach to software development. I choose
