@@ -332,7 +332,7 @@ export default function HomePage() {
             <p className={styles.greeting}>How you doin’?</p>
             <h1 className={styles.name}>I’m Umut Gençay Develi</h1>
             <p className={styles.nameNote}>I go by Gençay or Gen.</p>
-            <h2 className={styles.role}>Software Engineering student</h2>
+            <h2 className={styles.role}>Software Engineering</h2>
 
             <p>
               I take a problem-first approach to software development. I choose
